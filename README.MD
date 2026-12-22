@@ -20,7 +20,7 @@ O projeto tem como objetivo centralizar informações de clientes, operadoras, p
 | Tecnologia | Finalidade |
 |---|---|
 | Java 25 | Linguagem principal |
-| Spring Boot 4.2.0 | Framework backend |
+| Spring Boot 4.2.1 | Framework backend |
 | Spring Web MVC | Construção da API REST |
 | Spring Data JPA | Persistência e acesso a dados |
 | Hibernate | ORM |
@@ -42,7 +42,7 @@ src/
 │   │   └── ContractManagementApplication.java
 │   │
 │   └── resources/
-│       └── application.properties/
+│       └── application.properties
 │
 └── test/
 ```
@@ -80,8 +80,8 @@ A implementação será evoluída gradualmente, conforme as etapas de desenvolvi
 ### Clonar o repositório
 
 ```bash
-git clone <REPOSITORY_URL>
-cd contract-management
+git clone https://github.com/CauaAlexandreSantosss/gestao_contratos-.git
+cd gestao_contratos-/contract-management
 ```
 
 ### Configurar o banco de dados
